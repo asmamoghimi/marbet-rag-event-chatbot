@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-ollama
+pypdf
+pymupdf
+docarray
+torch
+faiss-cpu
+ollama
+numpy
